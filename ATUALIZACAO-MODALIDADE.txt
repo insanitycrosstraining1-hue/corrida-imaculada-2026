@@ -1,0 +1,1 @@
+Atualização: substituir apenas app/admin/panel.js e adicionar app/api/admin/modalidade/route.js no GitHub. Não requer SQL nem novas variáveis. Testar com uma inscrição autorizada e conferir CSV. O ZIP completo usa a versão anterior WhatsApp/consulta como base. Não sobrescrever outras alterações posteriores.
