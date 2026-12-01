@@ -1,0 +1,5 @@
+1. Execute MIGRACAO-CONTROLE-INSCRICOES.sql no SQL Editor do Supabase ANTES de publicar.
+2. Envie os arquivos da atualização parcial ao GitHub mantendo as pastas.
+3. Aguarde Ready. Entre no admin e clique Encerrar inscrições. A migração inicia aberta e não altera cadastros.
+4. Confira página inicial e consulta. Inscrições existentes podem retomar pagamento e anexar comprovante; o painel permanece ativo.
+5. Para reabrir, use o mesmo botão. Não há novas variáveis de ambiente.
